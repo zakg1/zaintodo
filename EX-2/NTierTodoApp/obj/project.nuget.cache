@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "dgSpecHash": "M1dujuwgDNo=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to get repository signature information for source https://api.nuget.org/v3-index/repository-signatures/5.0.0/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "filePath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to get repository signature information for source https://api.nuget.org/v3-index/repository-signatures/5.0.0/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "filePath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to get repository signature information for source https://api.nuget.org/v3-index/repository-signatures/5.0.0/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "filePath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to get repository signature information for source https://api.nuget.org/v3-index/repository-signatures/5.0.0/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "filePath": "C:\\Users\\White-Nigga\\Downloads\\ddddd\\EX-2\\NTierTodoApp\\NTierTodoApp.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
